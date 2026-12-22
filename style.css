@@ -1,0 +1,70 @@
+/* to all */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(197, 206, 197, 0.628);
+}
+
+/* to all particular elements */
+
+body > a {
+    display: inline-block;
+    color: rgb(91, 254, 197);
+    font-size: 25px;
+    background-color: rgba(163, 24, 24, 0.435);
+    padding: 0px 7px;
+
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* index.html */
+
+.mainTitle {
+    font-size: 66px;
+    text-align: center;
+    border: 8px solid lightblue;
+    width: 450px;
+    margin: 0px auto;
+    background-color: rgb(212, 212, 199);
+
+}
+
+.mainHref {
+    text-align: center;
+    width: 160px;
+}
+.sunny, .brownies, .cake {
+    border: 3px solid rgb(163, 24, 24);
+    background-color: rgba(163, 24, 24, 0.435);
+    margin-bottom: 20px;
+    width: 300px;
+    font-size: 25px;
+    
+}
+
+.sunny a, .brownies a, .cake a {
+    color: rgb(91, 254, 197);
+}
+
+
+
+/* Sunny side up recipe */
+
+.mainTitleSunny {
+    font-size: 50px;
+    border-bottom: 5px solid purple;
+}
+
+.descSunny {
+    font-size: 30px;
+}
+
+
+
